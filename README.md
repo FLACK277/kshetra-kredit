@@ -2,7 +2,7 @@
 
 Kshetra Kredit is a full-stack peer-to-peer (P2P) micro-lending platform built with **MongoDB, Express, React, and Node.js**. It connects rural and community borrowers who need accessible working capital in Indian Rupees (INR) with community lenders who fund loans slice-by-slice starting at ₹100 while earning transparent 8% p.a. simple interest returns.
 
-**Demo video:** [add your Loom / YouTube link here]
+**Demo video:** 
 
 ---
 
