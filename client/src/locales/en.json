@@ -1,0 +1,132 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "close": "Close",
+    "backHome": "Back to Home",
+    "clearFilters": "Clear Filters"
+  },
+  "nav": {
+    "brand": "Kshetra Kredit",
+    "home": "Home",
+    "marketplace": "Marketplace",
+    "slices": "Slices",
+    "investments": "My Investments",
+    "dashboard": "Dashboard",
+    "login": "Sign In",
+    "register": "Get Started",
+    "logout": "Log Out"
+  },
+  "landing": {
+    "badge": "Community P2P Micro-Lending in INR",
+    "heroTitle": "SLICE THE WAY YOU",
+    "heroHighlight": "LEND",
+    "heroSubtitle": "Transparent micro-loans for rural entrepreneurs, students, and artisans — funded slice by slice by community lenders.",
+    "needLoan": "Need a Loan?",
+    "wantInvest": "Want to Invest?",
+    "browseMarketplace": "Explore Marketplace",
+    "stats": {
+      "loansFunded": "Loans Funded",
+      "activeBorrowers": "Active Borrowers",
+      "annualReturn": "Fixed Return",
+      "minSlice": "Minimum Slice"
+    },
+    "featuresTitle": "Why Choose Kshetra Kredit?",
+    "featuresSubtitle": "Built for transparent, community-backed credit without hidden fine print.",
+    "features": {
+      "returns": {
+        "title": "Predictable 8% p.a. Returns",
+        "desc": "Earn fair, transparent returns while directly backing productive community livelihoods."
+      },
+      "trust": {
+        "title": "Trust & Credit Scoring",
+        "desc": "Evaluate borrowers using verified Trust Scores (0–100) and Credit Scores (300–850)."
+      },
+      "slices": {
+        "title": "Micro-Slices from ₹100",
+        "desc": "Diversify across multiple loans by funding small slices instead of taking single-loan risk."
+      },
+      "schedules": {
+        "title": "Automated Schedules",
+        "desc": "Monthly repayment schedules generate automatically the moment a loan reaches 100% funding."
+      }
+    },
+    "howItWorksTitle": "How Kshetra Kredit Works",
+    "borrowers": {
+      "title": "For Borrowers",
+      "steps": [
+        "Register as a Borrower and submit a loan request (₹2,000 – ₹1,00,000)",
+        "Get funded slice-by-slice from community lenders",
+        "Receive an automated monthly repayment schedule once 100% funded",
+        "Pay installments on time to boost your Trust & Credit Scores"
+      ],
+      "cta": "Start Borrowing"
+    },
+    "lenders": {
+      "title": "For Lenders",
+      "steps": [
+        "Register as a Lender and browse active community requests",
+        "Review loan purpose, term, and borrower Trust & Credit Scores",
+        "Fund slices starting at ₹100 with instant live progress updates",
+        "Track your portfolio value and earned returns in real time"
+      ],
+      "cta": "Start Investing"
+    }
+  },
+  "auth": {
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Sign in to your Kshetra Kredit account",
+    "registerTitle": "Create Your Account",
+    "registerSubtitle": "Join Kshetra Kredit as a Borrower or Community Lender",
+    "name": "Full Name",
+    "email": "Email Address",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "iWantTo": "I want to",
+    "borrowerRole": "Borrow",
+    "borrowerDesc": "Request community loans",
+    "lenderRole": "Invest",
+    "lenderDesc": "Fund loans & earn 8% p.a.",
+    "signInBtn": "Sign In",
+    "signingIn": "Signing in...",
+    "registerBtn": "Create Account",
+    "creatingAccount": "Creating account...",
+    "demoAccounts": "Seeded Demo Accounts",
+    "demoBorrower": "Demo Borrower",
+    "demoLender": "Demo Lender",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "subtitle": "Manage your loan requests, funding progress, and upcoming repayments",
+    "requestLoan": "Request New Loan",
+    "myLoans": "My Loan Requests",
+    "upcomingRepayments": "Repayment Schedule",
+    "payNow": "Pay Installment",
+    "paying": "Processing..."
+  },
+  "marketplace": {
+    "title": "Loan Marketplace",
+    "subtitle": "Discover vetted community loan requests and fund slices starting at ₹100",
+    "searchPlaceholder": "Search by purpose or borrower name...",
+    "fundLoan": "Fund This Loan"
+  },
+  "investments": {
+    "title": "My Investments",
+    "subtitle": "Track your funded slices, loan progress, and expected returns"
+  },
+  "chatbot": {
+    "title": "Kshetra Assistant",
+    "placeholder": "Ask about loans, slices, or repayments...",
+    "welcome": "Hi! I am your Kshetra Kredit assistant. How can I help you today?",
+    "suggestions": [
+      "How do I create a loan request?",
+      "How do I check my repayment schedule?",
+      "How do I invest money in loans?"
+    ]
+  }
+}
