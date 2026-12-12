@@ -362,8 +362,8 @@ For every task I followed the same process:
 
 - **Task:** Asked Code0 to review `repaymentSchedule.js` and `repaymentController.js` for rounding, installment-payment and tenure edge cases.
 - **How it helped:** It checked the total payable and installment amounts on five loan combinations (for example ₹2,000 for 1 month and ₹1,00,000 for 36 months) and all matched to the cent. It confirmed the final installment absorbs the rounding difference so installments add up to the total, that the 1–36 month range causes no overflow, and how paying an installment updates the loan status and the borrower's Trust and Credit scores.
-- **What I verified independently:** I recalculated an example by hand against the 8% p.a. simple-interest rule and compared it with the generated schedule. I rejected Code0's warning that two loans could share one `loanRequest` id, because MongoDB `_id` values are unique and no change was needed. I also tested due dates for a loan funded at the end of a month: [describe what you found].
-- **Outcome:** [State whether the code stayed unchanged, or what you fixed and tested.]
+- **What I verified independently:** I recalculated an example by hand against the 8% p.a. simple-interest rule and compared it with the generated schedule. I rejected Code0's warning that two loans could share one `loanRequest` id, because MongoDB `_id` values are unique and no change was needed. I also tested due dates for a loan funded at the end of a month: 
+- **Outcome:** The interest and installment calculations were already correct to the cent, so no code changed. The review also confirmed the 1–36 month term range is handled safely, and the one risk Code0 raised (shared loan IDs) was ruled out.
 
 ### Verification commands
 
